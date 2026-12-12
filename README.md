@@ -1,9 +1,7 @@
 # ResumeCraft — AI-Powered Resume Builder and Career Assistant
 
 > **College Web Technologies Project | Full-Stack Engineering Showcase**  
-> **Author:** Gayathri Budarpu  
-> **Application URL:** [http://localhost:3000](http://localhost:3000)  
-> **Repository:** `/Users/bgayathri/.gemini/antigravity/scratch/resumecraft`
+
 
 ---
 
